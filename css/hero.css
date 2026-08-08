@@ -1,0 +1,299 @@
+/* ==========================================
+                HERO
+========================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    align-items:center;
+
+    gap:80px;
+
+    padding-top:120px;
+
+    position:relative;
+
+}
+
+/* ==========================================
+            LEFT SIDE
+========================================== */
+
+.hero-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+    z-index:2;
+
+}
+
+.hero-tag{
+
+    width:max-content;
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    border:1px solid rgba(192,38,255,.35);
+
+    background:rgba(192,38,255,.08);
+
+    color:#d9c8ff;
+
+    font-size:.95rem;
+
+    letter-spacing:.6px;
+
+    backdrop-filter:blur(20px);
+
+}
+
+.hero h1{
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-size:7rem;
+
+    line-height:.92;
+
+    letter-spacing:-5px;
+
+    font-weight:700;
+
+}
+
+.hero h2{
+
+    font-size:2rem;
+
+    font-weight:600;
+
+}
+
+.hero p{
+
+    color:var(--muted);
+
+    font-size:1.15rem;
+
+}
+
+.hero h3{
+
+    font-size:1.4rem;
+
+    color:var(--purple);
+
+    font-style:italic;
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+            BUTTONS
+========================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:20px;
+
+}
+
+/* ==========================================
+            RIGHT SIDE
+========================================== */
+
+.hero-right{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+/* ==========================================
+            IMAGE
+========================================== */
+
+.image-container{
+
+    width:500px;
+
+    height:620px;
+
+    position:relative;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+
+    0 0 80px rgba(192,38,255,.25);
+
+}
+
+.image-container img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+/* ==========================================
+            ORBIT
+========================================== */
+
+.orbit-ring{
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(192,38,255,.18);
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    animation:rotateOrbit 20s linear infinite;
+
+}
+
+/* ==========================================
+            GLOW
+========================================== */
+
+.image-container::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-2px;
+
+    border-radius:35px;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(192,38,255,.25),
+
+        rgba(34,211,238,.2)
+
+    );
+
+    z-index:-1;
+
+    filter:blur(30px);
+
+}
+
+
+
+/* ==========================================
+        ANIMATIONS
+========================================== */
+
+@keyframes rotateOrbit{
+
+    from{
+
+        transform:translate(-50%,-50%) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translate(-50%,-50%) rotate(360deg);
+
+    }
+
+}
+
+@keyframes floatDot{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+        HERO GLOW
+========================================== */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    background:#8B5CF6;
+
+    border-radius:50%;
+
+    filter:blur(180px);
+
+    opacity:.15;
+
+    right:-150px;
+
+    top:100px;
+
+    z-index:-1;
+
+}

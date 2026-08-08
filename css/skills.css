@@ -1,0 +1,193 @@
+/* ==========================================
+                SKILLS
+========================================== */
+
+.skills{
+
+    padding:180px 0;
+
+}
+
+.skills-wrapper{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:70px;
+
+}
+
+.skill-category h3{
+
+    font-size:1.5rem;
+
+    margin-bottom:28px;
+
+    color:white;
+
+    font-family:"Space Grotesk",sans-serif;
+
+}
+.title-star{
+
+    display:inline-block;
+
+    width:12px;
+
+    height:12px;
+
+    margin-right:12px;
+
+    position:relative;
+
+    transform:rotate(45deg);
+
+    background:linear-gradient(
+        135deg,
+        #ffffff,
+        #f2d6ff,
+        #C026FF
+    );
+
+    border-radius:2px;
+
+    box-shadow:
+        0 0 10px rgba(192,38,255,.7),
+        0 0 20px rgba(192,38,255,.4);
+
+    animation:twinkle 3s ease-in-out infinite;
+
+}
+
+.title-star::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    transform:rotate(90deg);
+
+    border-radius:2px;
+
+    background:inherit;
+
+}
+
+@keyframes twinkle{
+
+    0%{
+
+        transform:rotate(45deg) scale(.9);
+
+        opacity:.7;
+
+    }
+
+    50%{
+
+        transform:rotate(45deg) scale(1.25);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:rotate(45deg) scale(.9);
+
+        opacity:.7;
+
+    }
+
+}
+
+.skill-list{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+}
+
+.skill-list span{
+
+    padding:16px 26px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    color:white;
+
+    transition:.35s ease;
+
+    cursor:default;
+
+    font-weight:500;
+
+}
+
+.skill-list span:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#C026FF;
+
+    box-shadow:0 0 35px rgba(192,38,255,.28);
+
+    background:rgba(192,38,255,.08);
+
+}
+.section-title{
+
+    margin-bottom:80px;
+
+}
+
+.section-title span{
+
+
+
+    color:#C026FF;
+
+    letter-spacing:4px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    font-family:"Inter",sans-serif;
+
+
+}
+
+.section-title h2{
+
+
+
+    margin-top:18px;
+
+    font-size:4.8rem;
+
+    line-height:1.1;
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-weight:700;
+
+    color:#F8FAFC;
+
+    max-width:700px;
+
+}

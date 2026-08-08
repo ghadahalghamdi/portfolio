@@ -1,0 +1,233 @@
+/* ==========================================
+            EXPERIENCE
+========================================== */
+
+.experience{
+
+    padding:180px 0;
+
+}
+
+.section-header{
+
+    margin-bottom:80px;
+
+}
+
+.section-header span{
+
+    color:#C026FF;
+
+    letter-spacing:4px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+}
+
+.section-header h2{
+
+    margin-top:18px;
+
+    font-size:4.8rem;
+
+    line-height:1.1;
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-weight:700;
+
+    color:#F8FAFC;
+
+    max-width:700px;
+
+} 
+/* ==========================================
+            TIMELINE
+========================================== */
+
+.timeline{
+
+    position:relative;
+
+    max-width:1000px;
+
+    margin:100px auto 0;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    transform:translateX(-50%);
+
+    width:2px;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        to bottom,
+
+        #C026FF,
+
+        rgba(192,38,255,.15)
+
+    );
+
+}
+
+/* ==========================================
+            ITEMS
+========================================== */
+
+.timeline-item{
+
+    position:relative;
+
+    width:50%;
+
+    padding:25px 45px;
+
+    margin-bottom:70px;
+
+}
+
+.timeline-item:nth-child(odd){
+
+    left:0;
+
+    text-align:right;
+
+}
+
+.timeline-item:nth-child(even){
+
+    left:50%;
+
+}
+
+/* ==========================================
+            DOT
+========================================== */
+
+.timeline-dot{
+
+    position:absolute;
+
+    top:45px;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#C026FF;
+
+    box-shadow:
+
+        0 0 20px #C026FF;
+
+}
+
+.timeline-item:nth-child(odd) .timeline-dot{
+
+    right:-10px;
+
+}
+
+.timeline-item:nth-child(even) .timeline-dot{
+
+    left:-8px;
+
+}
+
+/* ==========================================
+            CARD
+========================================== */
+
+.timeline-content{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    transition:.35s;
+    
+    width:420px;
+
+    max-width:100%;
+
+
+}
+
+.timeline-content:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#C026FF;
+
+    box-shadow:
+
+        0 0 35px rgba(192,38,255,.25);
+
+}
+
+.year{
+
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    color:#C026FF;
+
+    font-size:.9rem;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+}
+
+.timeline-content h3{
+
+    font-size:1.5rem;
+
+    margin-bottom:8px;
+
+}
+
+.timeline-content h4{
+
+    color:#d6d6d6;
+
+    font-weight:500;
+
+    margin-bottom:18px;
+
+}
+
+.timeline-content p{
+
+    color:var(--muted);
+
+    line-height:1.8;
+
+}
