@@ -562,3 +562,392 @@ footer strong{
     }
 
 }
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+/* ---------- TABLETS ---------- */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        padding: 18px 25px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .hero {
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero-image {
+        width: 420px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    /* General */
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+
+    /* ==========================
+       NAVBAR
+    ========================== */
+
+    nav {
+        width: 92%;
+        margin: 15px auto;
+        padding: 15px 18px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav img,
+    nav .logo {
+        max-width: 70px;
+    }
+
+
+    /* ==========================
+       HERO
+    ========================== */
+
+    .hero {
+        min-height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 120px;
+
+        gap: 45px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+
+        line-height: 1.05;
+    }
+
+    .hero h2 {
+        font-size: 1.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        width: min(85vw, 400px);
+
+        margin: auto;
+    }
+
+
+    /* ==========================
+       SECTIONS
+    ========================== */
+
+    section {
+        padding: 90px 0;
+    }
+
+    section h2 {
+        font-size: 2.5rem;
+
+        text-align: center;
+    }
+
+
+    /* ==========================
+       ABOUT
+    ========================== */
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-text {
+        font-size: 1rem;
+
+        line-height: 1.8;
+    }
+
+
+    /* ==========================
+       SKILLS
+    ========================== */
+
+    .skills-container {
+        width: 100%;
+    }
+
+    .skills-list {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 12px;
+    }
+
+    .skills-list span {
+        font-size: .9rem;
+
+        padding: 12px 18px;
+    }
+
+
+    /*EXPERIENCE*/
+
+    .timeline {
+        width: 100%;
+    }
+
+    .timeline::before {
+        left: 15px;
+    }
+
+    .timeline-item {
+        width: 100%;
+
+        padding-left: 45px;
+
+        padding-right: 0;
+
+        margin-bottom: 45px;
+
+        text-align: left;
+    }
+
+    .timeline-item:nth-child(even) {
+        margin-left: 0;
+    }
+
+    .timeline-dot {
+        left: 15px;
+    }
+
+    .timeline-content {
+        width: 100%;
+
+        max-width: none;
+
+        box-sizing: border-box;
+    }
+
+
+    /* PROJECTS */
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .project-card img {
+        width: 100%;
+
+        height: auto;
+
+        object-fit: cover;
+    }
+
+
+    /* CERTIFICATES*/
+
+    .certificates-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .certificate-card {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+
+    /* CERTIFICATE MODAL */
+
+    .certificate-box {
+        width: 88%;
+
+        max-height: 90vh;
+
+        overflow-y: auto;
+
+        padding: 20px;
+    }
+
+    .certificate-box img {
+        width: 100%;
+
+        height: auto;
+    }
+
+    .certificate-info h3 {
+        font-size: 1.4rem;
+    }
+
+
+    /* CONTACT */
+
+    .contact-container {
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+
+    /*BUTTONS */
+
+    button,
+    .btn,
+    .hero-buttons a {
+        min-height: 48px;
+    }
+
+
+    /* AURORA */
+
+    .aurora {
+        filter: blur(120px);
+
+        opacity: .16;
+    }
+
+    .aurora-1 {
+        width: 350px;
+
+        height: 350px;
+    }
+
+    .aurora-2 {
+        width: 300px;
+
+        height: 300px;
+    }
+
+    .aurora-3 {
+        width: 250px;
+
+        height: 250px;
+    }
+
+}
+
+
+/*SMALL PHONES */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding-top: 100px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero h2 {
+        font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+
+        box-sizing: border-box;
+
+        text-align: center;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+}
